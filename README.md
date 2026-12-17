@@ -9,7 +9,6 @@
 
 - Agentic workflows & orchestration (LangChain, LangGraph)
 - Retrieval evaluation and retrieval strategies
-- Cloud & DevOps: AWS, CI/CD, GitHub Actions
 - Backend Engineering: Asynchronous workflows, task queues, REST API design
 
 <!--
