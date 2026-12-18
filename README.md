@@ -10,6 +10,7 @@
 - Agentic workflows & orchestration (LangChain, LangGraph)
 - Retrieval evaluation and retrieval strategies
 - Backend Engineering: Asynchronous workflows, task queues, REST API design
+- Analytics Engineering
 
 <!--
 **adrian-sit/adrian-sit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
